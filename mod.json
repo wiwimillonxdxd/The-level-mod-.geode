@@ -1,0 +1,14 @@
+{
+  "geode": "4.6.0",
+  "gd": "2.2081",
+  "id": "tuusuario.video-level",
+  "name": "Video Level",
+  "version": "v0.1.0-alpha",
+  "developer": "tuusuario",
+  "description": "Alpha: completa niveles automaticamente.",
+  "settings": {
+    "enabled": { "type": "bool", "name": "Activado", "default": true },
+    "all-levels": { "type": "bool", "name": "Todos los niveles", "default": false },
+    "delay": { "type": "float", "name": "Retraso (segundos)", "default": 2.0, "min": 0.0, "max": 60.0 }
+  }
+}
